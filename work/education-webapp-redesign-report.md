@@ -7,10 +7,10 @@
 
 | Skill | Status | Path |
 | --- | --- | --- |
-| education-webapp-redesign | runtime-loaded | /Users/kimhongnyeon/.agents/skills/education-webapp-redesign/SKILL.md |
-| impeccable | runtime-loaded (degraded single-context audit) | /Users/kimhongnyeon/.agents/skills/impeccable/SKILL.md |
-| ui-ux-pro-max | runtime-loaded (runtime-cli) | /Users/kimhongnyeon/.codex/skills/ui-ux-pro-max/SKILL.md |
-| redesign-existing-projects | runtime-loaded | /Users/kimhongnyeon/.agents/skills/redesign-existing-projects/SKILL.md |
+| education-webapp-redesign | runtime-loaded | ~/.agents/skills/education-webapp-redesign/SKILL.md |
+| impeccable | runtime-loaded (degraded single-context audit) | ~/.agents/skills/impeccable/SKILL.md |
+| ui-ux-pro-max | runtime-loaded (runtime-cli) | ~/.codex/skills/ui-ux-pro-max/SKILL.md |
+| redesign-existing-projects | runtime-loaded | ~/.agents/skills/redesign-existing-projects/SKILL.md |
 | imagegen | pass | built-in image_gen으로 v3 생성 후 화면 표시 크기에 맞춘 v4 PNG 파생본 사용 |
 
 ## Changed Files
